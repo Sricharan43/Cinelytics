@@ -1,0 +1,16 @@
+const mongoose = require('mongoose');
+
+const movieSchema = new mongoose.Schema({
+    title: { type: String, required: true },
+    year: { type: Number, required: true },
+    industry: { type: String, required: true },
+    genre: { type: String, required: true },
+    budget: { type: Number, required: true },
+    revenue: { type: Number, required: true },
+    director: { type: String, required: true },
+    cast: { type: String, required: true },
+    rating: { type: Number, required: true },
+    votes: { type: Number, required: true },
+}, { timestamps: true });
+
+module.exports = mongoose.model('Movie', movieSchema);
